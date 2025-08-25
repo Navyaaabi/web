@@ -1,0 +1,20 @@
+.box{
+    height: 200px;
+    width: 200px;
+    background-color: cadetblue;
+}
+.red{
+    background-color:rebeccapurple ;
+}
+.container{
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+
+}       
+.profile.-contaiener{
+    height: 60vh;
+    width: 60px;
+    border-radius: 100px;
+}
